@@ -11,7 +11,7 @@
 | 西北工业大学 | [1195343015/modern-npu-thesis](https://github.com/1195343015/modern-npu-thesis) | 本科 / 硕士 / 博士 | 142 | 2026-12-04 |
 | 上海大学 | [shuosc/SHU-Bachelor-Thesis-Typst](https://github.com/shuosc/SHU-Bachelor-Thesis-Typst) | 本科 | 120 | 2025-12-05 |
 | 浙江大学 | [Shuenhoy/modern-zju-thesis](https://github.com/Shuenhoy/modern-zju-thesis) | 本科 / 硕士 / 博士 | 110 | 2026-05-13 |
-| 上海交通大学 | [sjtug/modern-sjtu-thesis](https://github.com/sjtug/modern-sjtu-thesis) | 本科 / 硕士 / 博士 | 89 | 2026-10-14 |
+| 上海交通大学 | [sjtug/modern-sjtu-thesis](https://github.com/sjtug/modern-sjtu-thesis) | 本科 / 硕士 / 博士 | 88 | 2026-10-14 |
 | 西安电子科技大学 | [Hubert9982/typst_xdutemplate](https://github.com/Hubert9982/typst_xdutemplate) | 本科 | 88 | 2026-05-17 |
 | 哈尔滨工业大学 | [hitszosa/universal-hit-thesis](https://github.com/hitszosa/universal-hit-thesis) | 本科 / 硕士 / 博士 | 63 | 2026-04-08 |
 | 东南大学 | [csimide/SEU-Typst-Template](https://github.com/csimide/SEU-Typst-Template) | 本科 / 硕士 / 博士 | 45 | 2025-07-21 |
@@ -22,12 +22,12 @@
 | 华东师范大学 | [jtchen2k/modern-ecnu-thesis](https://github.com/jtchen2k/modern-ecnu-thesis) | 本科 / 硕士 / 博士 | 30 | 2025-09-19 |
 | 电子科技大学 | [uestc-typst/thesis-template](https://github.com/uestc-typst/thesis-template) | 本科 / 硕士 / 博士 | 30 | 2026-07-10 |
 | 中国人民大学 | [ruc-thesis/modern-ruc-thesis](https://github.com/ruc-thesis/modern-ruc-thesis) | 本科 | 29 | 2026-06-05 |
+| 北京邮电大学 | [FA555/bupt-upt](https://github.com/FA555/bupt-upt) | 本科 | 25 | 2026-04-26 |
 | 中国地质大学（武汉） | [Rsweater/cug-thesis-typst](https://github.com/Rsweater/cug-thesis-typst) | 本科 / 硕士 / 博士 | 24 | 2025-04-21 |
 | 山东大学 | [GrooveWJH/unofficial-sdu-thesis](https://github.com/GrooveWJH/unofficial-sdu-thesis) | 本科 | 24 | 2026-09-19 |
 | 北京理工大学 | [Ri-Nai/BIT-Typst-Template](https://github.com/Ri-Nai/BIT-Typst-Template) | 本科 | 23 | 2025-11-18 |
-| 北京邮电大学 | [FA555/bupt-upt](https://github.com/FA555/bupt-upt) | 本科 | 23 | 2026-04-26 |
 | 中国农业大学 | [JWangL5/CAU-ThesisTemplate-Typst](https://github.com/JWangL5/CAU-ThesisTemplate-Typst) | 本科 / 硕士 / 博士 | 20 | 2025-04-08 |
-| 北京航空航天大学 | [wangjq4214/buaa-thesis](https://github.com/wangjq4214/buaa-thesis) | 硕士 / 博士 | 19 | 2026-12-09 |
+| 北京航空航天大学 | [wangjq4214/buaa-thesis](https://github.com/wangjq4214/buaa-thesis) | 硕士 / 博士 | 19 | 2026-12-24 |
 | 中国科学院大学 | [Vncntvx/modern-ucas-thesis](https://github.com/Vncntvx/modern-ucas-thesis) | 硕士 / 博士 | 16 | 2026-09-29 |
 | 四川大学 | [The-Brotherhood-of-SCU/SCU-typst-template](https://github.com/The-Brotherhood-of-SCU/SCU-typst-template) | 本科 | 16 | 2025-05-22 |
 <!-- END:repo-table -->
@@ -49,6 +49,7 @@
 ## 收录说明
 
 表中的 `Stars` 和 `最近提交` 由脚本自动同步，可以手动运行 `scripts/sync_github_metrics.ps1` 刷新。当前仓库收录并不保证全面，未出现在列表中的学校或模板不代表不存在，只表示尚未纳入当前数据集。若同一学校同一学位存在多个可选模板，原则上优先保留当前更活跃的一项。
+
 
 
 
